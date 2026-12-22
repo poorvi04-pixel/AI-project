@@ -1,4 +1,6 @@
-# Hostel Room Allocation System
+# AI-project
+
+## Hostel Room Allocation System
 
 A Streamlit application for hostel wardens to register rooms and residents, allocate beds, record check-outs and room changes, search resident allocations, and review room- and block-wise occupancy.
 
@@ -40,20 +42,21 @@ python -m unittest discover -s tests -v
 
 ## Git and GitHub workflow
 
-After Git is installed and configured with your GitHub identity:
+For a new GitHub repository, use the following workflow:
 
 ```powershell
 git init
-git add database.py requirements.txt .gitignore
-git commit -m "Create hostel allocation data layer"
-git switch -c feature/occupancy-dashboard
-git add app.py tests README.md
-git commit -m "Add occupancy dashboard and allocation safeguards"
+git add .
+git commit -m "Add hostel room allocation app"
+git switch -c feature/occupancy-chart
+# Make and test the enhancement, then stage the changed files.
+git add app.py
+git commit -m "Add block occupancy chart"
 git remote add origin https://github.com/<your-username>/<your-repository>.git
-git push -u origin feature/occupancy-dashboard
+git push -u origin feature/occupancy-chart
 ```
 
-Replace the remote URL with the repository you create on GitHub. Include the repository URL when submitting the project.
+Replace the remote URL with your repository. For an existing GitHub repository, fetch and integrate its default branch before pushing the feature branch.
 
 ## Screenshots and demo
 
