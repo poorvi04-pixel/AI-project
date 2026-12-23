@@ -64,4 +64,5 @@ Run the app, populate a few rooms and residents, then capture the app in VS Code
 
 ## AI-assisted development
 
-An AI coding assistant was used to translate the assessment requirements into the Streamlit interface, SQLite schema and allocation safeguards, focused database tests, and setup documentation. The generated implementation should still be reviewed and tested in the local VS Code/Python environment before submission.
+An AI coding assistant was used to translate the assessment requirements into the Streamlit interface, SQLite schema and allocation safeguards, focused database tests, and setup documentation. The generated implementation should still be reviewed and tested in the local VS Code/Python environment before submission
+http://127.0.0.1:8501/
